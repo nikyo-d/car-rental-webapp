@@ -1,0 +1,40 @@
+[
+  {
+    "carVin": "ZFF76LHA6E0123454",
+    "quantity": 1,
+    "customer": {
+      "name": "John Smith",
+      "phone": "0412345678",
+      "email": "example@email.com",
+      "license": "N1234567"
+    },
+    "rental": {
+      "pickDate": "2025-05-27",
+      "pickTime": "10:30 AM",
+      "returnDate": "2025-05-30",
+      "returnTime": "10:00 AM",
+      "totalPrice": "597"
+    },
+    "status": "confirmed",
+    "orderDate": "2025-05-24"
+  },
+  {
+    "carVin": "JTMBFREV80J123453",
+    "quantity": 1,
+    "customer": {
+      "name": "Meiling Dong",
+      "phone": "0460333333",
+      "email": "mdong@email.com",
+      "license": "N1212121"
+    },
+    "rental": {
+      "pickDate": "2025-06-10",
+      "pickTime": "3:00 PM",
+      "returnDate": "2025-06-25",
+      "returnTime": "12:00 PM",
+      "totalPrice": "1380"
+    },
+    "status": "confirmed",
+    "orderDate": "2025-05-24"
+  }
+]

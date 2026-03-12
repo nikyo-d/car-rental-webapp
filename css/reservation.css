@@ -1,0 +1,255 @@
+body {
+  background: #f5f7fa;
+  min-height: 100vh;
+}
+
+.reservation-wrapper {
+  display: flex;
+  max-width: 1100px;
+  margin: 44px auto;
+  gap: 56px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 3px 24px rgba(44,62,80,0.11);
+  padding: 48px 48px 60px 48px;
+}
+@media (max-width: 900px) {
+  .reservation-wrapper {
+    flex-direction: column;
+    padding: 18px 2vw 18px 2vw;
+    gap: 24px;
+  }
+}
+
+.reservation-car-card {
+  flex: 1 1 350px;
+  min-width: 250px;
+  max-width: 420px;
+  background: #f7f9fc;
+  border-radius: 18px;
+  padding: 38px 28px 38px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 2px 18px rgba(44,62,80,0.10);
+}
+
+.reservation-car-img {
+  width: 330px;
+  height: 200px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 28px auto;
+  background: #fff;
+  border-radius: 18px;
+}
+
+.reservation-car-title {
+  font-family: 'Montserrat',sans-serif;
+  font-size: 1.45rem; 
+  font-weight: 700;
+  color: #344968;
+  margin-bottom: 12px;
+  letter-spacing: 0.01em;
+  text-align: center;
+}
+.reservation-car-title .model {
+  color: #2176d2;
+}
+.reservation-car-info {
+  font-size: 1.11rem;
+  color: #444;
+  font-weight: 500;
+  margin-bottom: 13px;
+  text-align: center;
+}
+.reservation-car-info span {
+  display: block;
+  margin-bottom: 2px;
+  color: #757575;
+}
+.reservation-car-desc {
+  font-size: 1.11rem;
+  color: #444;
+  margin-bottom: 26px;
+  margin-top: 10px;
+  text-align: center;
+}
+.reservation-car-price {
+  font-size: 1.45rem;   
+  color: #2176d2;
+  font-weight: 700;
+  margin: 22px 0 0 0;
+  letter-spacing: 0.01em;
+  text-align: center;
+}
+
+.reservation-form-section {
+  flex: 2 1 470px;
+  min-width: 340px;
+  padding-left: 2vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+@media (max-width: 900px) {
+  .reservation-form-section { padding-left: 0;}
+}
+
+.reservation-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2.15rem;
+  font-weight: 800;
+  color: #254b73;
+  margin: 0 auto 36px auto;
+  text-align: center;
+  letter-spacing: 0.01em;
+}
+@media (max-width: 700px) {
+  .reservation-title {
+    font-size: 1.27rem;
+    margin-bottom: 18px;
+  }
+}
+
+.reservation-form-title {
+  font-family: 'Montserrat',sans-serif;
+  font-size: 1.37rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: #111;
+  letter-spacing: 0.01em;
+}
+.reservation-form label {
+  font-weight: 700;
+  color: #222;
+  font-size: 1.04rem;
+  margin-bottom: 2px;
+  display: block;
+}
+.form-group {
+  margin-bottom: 13px;
+}
+.reservation-form input,
+.reservation-form select {
+  width: 100%;
+  font-size: 1.06rem;
+  padding: 8px 13px;
+  border-radius: 7px;
+  background: #f5f8fa;
+  border: 1.5px solid #d2d7dd;
+  margin-bottom: 2px;
+  outline: none;
+  color: #222;
+  transition: border-color 0.15s;
+}
+.reservation-form input:focus,
+.reservation-form select:focus {
+  border-color: #2176d2;
+}
+.input-eg {
+  color: #b4b7be;
+  font-size: 0.98rem;
+  margin-bottom: 2px;
+  font-weight: 400;
+}
+.input-feedback {
+  min-height: 18px;
+  font-size: 0.98em;
+  color: transparent;  
+  transition: all 0.13s;
+}
+.input-feedback.error {
+  color: #e53935;
+}
+
+.input-feedback.active { display: block; }
+.form-row-2col {
+  display: flex;
+  gap: 18px;
+}
+.form-row-2col > .form-group {
+  flex: 1;
+}
+.total-price {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #111;
+  margin: 32px 0 10px 0;
+  text-align: right;
+  letter-spacing: 0.01em;
+}
+.reservation-btns {
+  display: flex;
+  gap: 18px;
+  margin-top: 22px;
+}
+.reservation-btns button {
+  font-size: 1.13rem;
+  min-width: 118px;
+  padding: 8px 18px;
+  border-radius: 7px;
+  border: none;
+  font-weight: 700;
+  background: #f2f5fa;
+  color: #aaa;
+  cursor: not-allowed;
+  transition: all 0.15s;
+}
+.reservation-btns button.enabled {
+  background: #222;
+  color: #fff;
+  cursor: pointer;
+}
+.reservation-btns .btn-cancel {
+  background: #f5f5f5;
+  color: #444;
+  border: 1.2px solid #c5c8cc;
+  cursor: pointer;
+}
+
+.reservation-btns {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+  margin-top: 32px;
+}
+
+.reservation-btns button {
+  flex: 1 1 120px;
+  max-width: 170px;
+  font-size: 1.13rem;
+  padding: 10px 0;
+  border-radius: 8px;
+  border: none;
+  font-weight: 700;
+  background: #222;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.15s;
+  box-shadow: 0 2px 6px rgba(44,62,80,0.06);
+  letter-spacing: 0.01em;
+}
+
+#submit-btn {
+  background: #2176d2;
+  color: #fff;
+}
+#submit-btn:disabled {
+  background: #9bb7d9;
+  color: #e4e8ee;
+  cursor: not-allowed;
+}
+#back-btn,
+#cancel-btn {
+  background: #f2f5fa;
+  color: #333;
+  border: 1.2px solid #d3d6dc;
+}
+#back-btn:hover,
+#cancel-btn:hover {
+  background: #e4e9f1;
+  color: #111;
+  border-color: #2176d2;
+}

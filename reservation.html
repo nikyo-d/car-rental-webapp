@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Reservation - OZ Car Rentals</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/reservation.css">
+    <style>
+      body {
+        background: #f5f7fa;
+        min-height: 100vh;
+      }
+    </style>
+</head>
+<body>
+    <div id="header"></div>
+    <main>
+        <div class="reservation-title">Reservation</div>
+        <div class="reservation-wrapper" id="reservation-main">
+        </div>
+    </main>
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        fetch('logo.html')
+          .then(res => res.text())
+          .then(html => {
+            document.getElementById('header').innerHTML = html;
+          });
+      });
+    </script>
+    <script src="js/reservation.js"></script>
+</body>
+</html>

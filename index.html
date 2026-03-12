@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OZ Car Rentals - Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header"></div>
+    <main>
+        <section class="hero-section">
+            <div class="hero-bg"></div>
+            <div class="hero-overlay">
+                <h2>Premium Car Rental in Sydney</h2>
+                <p>Discover our wide range of vehicles at competitive prices. Whether you need a car for business or leisure, we have the perfect vehicle for you.</p>
+            </div>
+        </section>
+        <div class="main-content">
+            <h2 class="section-title">All Vehicles</h2>
+            <div class="car-grid" id="car-grid"></div>
+        </div>
+    </main>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            fetch('header.html')
+                .then(res => res.text())
+                .then(html => {
+                    document.getElementById('header').innerHTML = html;
+                    afterHeaderLoaded();
+                });
+        });
+    </script>
+    <script src="js/render.js"></script>
+</body>
+</html>

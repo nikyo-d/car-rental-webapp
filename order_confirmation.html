@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Order Confirmation - OZ Car Rentals</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/order_confirmation.css">
+</head>
+<body>
+    <div id="header"></div>
+    <main>
+        <div class="order-confirmation-title">Order Confirmation</div>
+        <div class="order-confirmation-wrapper">
+            <div id="order-confirmation-main" class="order-confirm-box">
+            </div>
+        </div>
+    </main>
+    <div class="order-modal-mask" id="order-modal-mask"></div>
+    <div class="order-modal-popup" id="order-modal-popup">
+      <div class="modal-emoji">🎉🎉🎉</div>
+      <h2>Reservation confirmed!</h2>
+      <div class="modal-success-text">
+        Your car has been successfully reserved.<br>We look forward to serving you!
+      </div>
+      <button class="modal-btn" id="modal-back-btn">Back Home</button>
+    </div>
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        fetch('logo.html')
+          .then(res => res.text())
+          .then(html => {
+            document.getElementById('header').innerHTML = html;
+          });
+      });
+    </script>
+    <script src="js/order_confirmation.js"></script>
+</body>
+</html>
